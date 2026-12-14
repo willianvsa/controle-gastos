@@ -1,0 +1,11 @@
+# Saída do Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Sistema
+.DS_Store
+Thumbs.db
