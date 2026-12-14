@@ -6,6 +6,9 @@ target/
 *.iml
 out/
 
+# Anotações locais do assistente (Claude Code)
+CLAUDE.md
+
 # Sistema
 .DS_Store
 Thumbs.db
