@@ -1,7 +1,6 @@
 # Controle de Gastos 💰
 
-<!-- Depois de subir no GitHub, troque SEU-USUARIO pelo seu usuário para o selo funcionar -->
-![Testes](https://github.com/SEU-USUARIO/controle-gastos/actions/workflows/testes.yml/badge.svg)
+[![Testes](https://github.com/willianvsa/controle-gastos/actions/workflows/testes.yml/badge.svg)](https://github.com/willianvsa/controle-gastos/actions/workflows/testes.yml)
 
 Aplicação de console em **Java 21** para registrar e acompanhar gastos pessoais, com foco em código limpo e **testes automatizados** (JUnit 5).
 
